@@ -1,30 +1,45 @@
-<html>
-    <head>
-        <title>Prueba</title>
-    </head>
-    <body>  
-        <form>
-        <label>Correo:
-            <input type="email" name="Correo" required>
-    </label> <br><br>
-   <label>URL:
-        <input type="url" name="sitio" placeholder="https://ejemplo.com" required>
-    </label> <br><br>
-    <label>Edad:
-        <input type="number"    name="edad"     min="0"     max="120"   step="1">
-    </label> <br><br>
-    <label>Fecha:   
-        <input type="date"      name="fecha"> 
-    </label> <br><br>
-    <label>Volumen:   
-        <input type="range"     name="volumen"  min="0"     max="100"   step="5">
-    </label> <br><br>
-    <label>Color:
-        <input type="color"     name="tono"     value="ff0000"> 
-    </label> <br><br>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica HTML5 y JavaScript</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
 
-    <button>Enviar</button> 
-    </form>
+    <h1>Práctica HTML5 y JavaScript</h1>
 
-    </body>
+    
+    <section>
+        <h2>Ejercicio 1: Dialog</h2>
+
+        <dialog id="miDialogo">
+            <p>Este es un mensaje en una ventana de diálogo.</p>
+            <button id="cerrar">Cerrar</button>
+        </dialog>
+
+        <button id="abrir">Abrir diálogo</button>
+    </section>
+
+    
+    <section>
+        <h2>Ejercicio 2: Progress</h2>
+        <p>
+            Cargando archivo:
+            <progress id="barra" value="0" max="100">0%</progress>
+        </p>
+    </section>
+
+   
+    <section>
+        <h2>Ejercicio 3: Drag and Drop</h2>
+
+        <div id="caja"
+             draggable="true">
+            Arrástrame
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
 </html>
